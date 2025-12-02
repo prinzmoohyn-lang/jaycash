@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Background ===== */
+body {
+  background: linear-gradient(135deg, #09119b, #4175be);
+  height: 100vh;
+  overflow-y: auto;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  backdrop-filter: blur(8px);
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-links li:hover,
+.active-link {
+  color: #00f3ff;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== PAGE SECTIONS ===== */
+.page {
+  display: none;
+  width: 400px;
+}
+
+.page.active {
+  display: block;
+}
+
+/* ===== CARD DESIGN ===== */
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #4175be;
+}
+
+/* ===== BALANCE ===== */
+.balance-display {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+/* ===== INPUTS ===== */
+label {
+  margin-top: 15px;
+  display: block;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #4175be;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #4175be;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #315ea3;
+}
+
+/* ===== LEDGER TABLE ===== */
+.ledger-table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+.ledger-table th,
+.ledger-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ===== MESSAGE BOX ===== */
+.message {
+  margin-top: 10px;
+  text-align: center;
+}
